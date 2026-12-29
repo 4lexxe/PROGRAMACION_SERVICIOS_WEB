@@ -1,0 +1,62 @@
+/* Animaciones SVG */
+.svg-icon {
+    stroke-dasharray: 100;
+    stroke-dashoffset: 100;
+    stroke-width: 2;
+    fill-opacity: 0;
+}
+
+.svg-icon path, 
+.svg-icon circle, 
+.svg-icon line,
+.svg-icon rect {
+    animation: drawSVG 2s forwards;
+}
+
+/* Animación para dibujar SVG */
+@keyframes drawSVG {
+    to {
+        stroke-dashoffset: 0;
+        fill-opacity: 1;
+    }
+}
+
+/* Animación para ícono de spinner */
+.svg-spinner {
+    animation: rotateSVG 1.5s linear infinite;
+    transform-origin: center;
+}
+
+@keyframes rotateSVG {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Animación para estilos hover en íconos */
+.svg-hover {
+    transition: transform 0.3s, fill 0.3s, stroke 0.3s;
+}
+
+.svg-hover:hover {
+    transform: scale(1.2);
+    fill: var(--primary-color);
+    stroke: var(--accent-color);
+}
+
+/* Variación para logos SVG */
+.logo-svg {
+    transition: filter 0.3s;
+}
+
+.logo-svg:hover {
+    filter: drop-shadow(0 0 3px var(--primary-color));
+}
+
+/* Morph animation entre formas SVG */
+.svg-morph path {
+    transition: d 0.5s;
+}
+
+.svg-morph:hover path {
+    d: path("M10,30 A20,20 0,0,1 50,30 A20,20 0,0,1 90,30 Q90,60 50,80 Q10,60 10,30 Z");
+}

@@ -1,0 +1,230 @@
+.trainers-container {
+    padding: 3rem 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.trainers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+    margin-bottom: 4rem;
+}
+
+/* Tarjetas con efecto flip */
+.trainer-card {
+    perspective: 1000px;
+    height: 500px; /* Altura suficiente para todo el contenido */
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Efecto flip al hacer hover */
+.trainer-card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card-front {
+    background: var(--card-bg);
+}
+
+.card-back {
+    background: var(--card-bg);
+    transform: rotateY(180deg);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-y: auto; /* Scroll si es necesario */
+}
+
+.card-front img {
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+}
+
+.trainer-info {
+    padding: 1.5rem;
+}
+
+.trainer-info h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.4rem;
+}
+
+.trainer-specialty {
+    display: block;
+    color: var(--primary-color);
+    font-weight: 500;
+    margin-bottom: 0.8rem;
+}
+
+/* Contenido de la parte trasera */
+.card-back h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+    font-size: 1.3rem;
+}
+
+.trainer-bio {
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    overflow-wrap: break-word;
+    color: var(--text-color);
+    flex-grow: 1;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.skill {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.8rem;
+}
+
+.skill span:first-child {
+    flex: 1;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.skill .skill-value {
+    margin-left: 0.5rem;
+    color: var(--primary-color);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+/* Barra de habilidades más compacta */
+.bar {
+    height: 6px;
+    flex: 2;
+    margin: 0 0.5rem;
+}
+
+.trainer-contact {
+    margin-top: 1rem;
+}
+
+.btn-trainer {
+    display: inline-block;
+    padding: 0.7rem 1.3rem;
+    background: var(--primary-color);
+    color: white;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btn-trainer:hover {
+    background: var(--secondary-color);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.trainers-cta {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    padding: 3rem 2rem;
+    text-align: center;
+    border-radius: 15px;
+    color: white;
+    margin-top: 2rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.trainers-cta h2 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.trainers-cta p {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: white;
+    color: var(--primary-color);
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Scroll personalizado para la parte trasera */
+.card-back::-webkit-scrollbar {
+    width: 4px;
+}
+
+.card-back::-webkit-scrollbar-track {
+    background: var(--gray-200);
+    border-radius: 10px;
+}
+
+.card-back::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 10px;
+}
+
+.card-back::-webkit-scrollbar-thumb:hover {
+    background: var(--secondary-color);
+}
+
+/* Estilo para mejorar accesibilidad en pantallas táctiles */
+@media (hover: none) {
+    .card-back {
+        padding-right: 10px; /* Espacio para el scrollbar */
+    }
+}
+
+@media (max-width: 768px) {
+    .trainers-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .trainer-card {
+        max-width: 350px;
+        margin: 0 auto;
+        height: 480px; /* Algo más pequeño en móviles */
+    }
+    
+    .skill span:first-child {
+        font-size: 0.85rem;
+    }
+    
+    .trainer-bio {
+        font-size: 0.85rem;
+        max-height: 120px;
+    }
+}

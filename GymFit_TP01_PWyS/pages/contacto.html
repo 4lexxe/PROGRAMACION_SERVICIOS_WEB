@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - GymFit</title>
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+    
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+    <!-- Skip link para accesibilidad -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <header>
+        <!-- Navbar con Bootstrap -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">GymFit</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+                        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="clases.html">Clases</a></li>
+                        <li class="nav-item"><a class="nav-link" href="entrenadores.html">Entrenadores</a></li>
+                        <li class="nav-item"><a class="nav-link" href="precios.html">Precios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    </ul>
+                    <a href="contacto.html" class="btn btn-primary" aria-current="page">Contacto</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Contacta con Nosotros</h1>
+            <p>Estamos aquí para responder tus preguntas</p>
+        </div>
+    </section>
+
+    <main id="main-content" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="contact-info">
+                        <h2>Información de Contacto</h2>
+                        <p>Completa el formulario o utiliza los datos de contacto a continuación:</p>
+                        
+                        <div class="contact-card mt-4">
+                            <div class="contact-card-item">
+                                <div class="icon-wrapper">
+                                    <i class="bi bi-geo-alt"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Dirección</h3>
+                                    <p>Facultad de Ingeniería - UNJu<br>Av. Italia esquina Martiarena<br>San Salvador de Jujuy, Argentina</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-card-item">
+                                <div class="icon-wrapper">
+                                    <i class="bi bi-telephone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Teléfono</h3>
+                                    <p><a href="tel:+543881234567">+54 (388) 123-4567</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-card-item">
+                                <div class="icon-wrapper">
+                                    <i class="bi bi-envelope"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Email</h3>
+                                    <p><a href="mailto:info@gymfit.com">info@gymfit.com</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-card-item">
+                                <div class="icon-wrapper">
+                                    <i class="bi bi-clock"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Horarios</h3>
+                                    <p>Lunes a Viernes: 06:00 - 23:00<br>Sábados: 08:00 - 20:00<br>Domingos: 09:00 - 14:00</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-media mt-4">
+                            <h3>Síguenos</h3>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                                <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                                <a href="#" class="social-icon" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                                <a href="#" class="social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="contact-form-container">
+                        <h2>Envíanos un Mensaje</h2>
+                        <p>Completa el formulario y te responderemos a la brevedad.</p>
+                        
+                        <!-- Formulario de contacto con validación en tiempo real -->
+                        <form id="contactForm" class="contact-form needs-validation" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6 form-group">
+                                    <label for="firstName" class="form-label">Nombre *</label>
+                                    <input type="text" class="form-control" id="firstName" required minlength="2" data-validation-message="Por favor ingresa tu nombre">
+                                    <div class="invalid-feedback">
+                                        Por favor ingresa tu nombre (mínimo 2 caracteres)
+                                    </div>
+                                    <div class="valid-feedback">
+                                        ¡Perfecto!
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 form-group">
+                                    <label for="lastName" class="form-label">Apellido *</label>
+                                    <input type="text" class="form-control" id="lastName" required minlength="2" data-validation-message="Por favor ingresa tu apellido">
+                                    <div class="invalid-feedback">
+                                        Por favor ingresa tu apellido (mínimo 2 caracteres)
+                                    </div>
+                                    <div class="valid-feedback">
+                                        ¡Perfecto!
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 form-group">
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="email" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" data-validation-message="Por favor ingresa un email válido">
+                                    <div class="invalid-feedback">
+                                        Por favor ingresa un email válido
+                                    </div>
+                                    <div class="valid-feedback">
+                                        ¡Perfecto!
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 form-group">
+                                    <label for="phone" class="form-label">Teléfono</label>
+                                    <input type="tel" class="form-control" id="phone" pattern="[0-9]{10}" data-bs-toggle="tooltip" data-bs-placement="top" title="Formato: 10 dígitos sin espacios ni guiones">
+                                    <div class="invalid-feedback">
+                                        Ingresa un número válido de 10 dígitos
+                                    </div>
+                                    <div class="valid-feedback">
+                                        ¡Perfecto!
+                                    </div>
+                                    <small class="form-text text-muted">Formato: 3881234567 (opcional)</small>
+                                </div>
+                                
+                                <div class="col-md-12 form-group">
+                                    <label for="subject" class="form-label">Asunto *</label>
+                                    <input type="text" class="form-control" id="subject" required minlength="5" data-validation-message="Por favor ingresa el asunto">
+                                    <div class="invalid-feedback">
+                                        Por favor ingresa el asunto (mínimo 5 caracteres)
+                                    </div>
+                                    <div class="valid-feedback">
+                                        ¡Perfecto!
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-12 form-group">
+                                    <label for="message" class="form-label">Mensaje *</label>
+                                    <textarea class="form-control" id="message" rows="5" required minlength="10" data-validation-message="Por favor ingresa tu mensaje"></textarea>
+                                    <div class="invalid-feedback">
+                                        Por favor ingresa tu mensaje (mínimo 10 caracteres)
+                                    </div>
+                                    <div class="valid-feedback">
+                                        ¡Perfecto!
+                                    </div>
+                                    <div class="char-counter"><span id="charCount">0</span>/500 caracteres</div>
+                                    <div class="char-limit-alert">Has alcanzado el límite de caracteres</div>
+                                </div>
+                                
+                                <div class="col-md-12 form-group">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="privacyPolicy" required>
+                                        <label class="form-check-label" for="privacyPolicy">
+                                            He leído y acepto la <a href="#" data-bs-toggle="modal" data-bs-target="#privacyModal">política de privacidad</a> *
+                                        </label>
+                                        <div class="invalid-feedback">
+                                            Debes aceptar la política de privacidad
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-12 text-center mt-4">
+                                    <button type="submit" id="submitBtn" class="btn btn-primary btn-lg">
+                                        <span class="spinner-border spinner-border-sm d-none" id="submitSpinner" role="status" aria-hidden="true"></span>
+                                        <span id="submitText">Enviar Mensaje</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mapa -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="map-container">
+                        <h2 class="text-center mb-4">Nuestra Ubicación</h2>
+                        <div class="responsive-map">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3635.813075461683!2d-65.3031763!3d-24.1853292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x941b0f32ec11f92f%3A0xf0b9be2f196cde3c!2sFacultad%20de%20Ingenier%C3%ADa%20-%20UNJu!5e0!3m2!1ses!2sar!4v1681234567890!5m2!1ses!2sar" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de GymFit"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal de confirmación -->
+    <div class="modal fade" id="confirmationModal" tabindex="-1" aria-labelledby="confirmationModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="confirmationModalLabel">¡Mensaje Enviado!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="text-center mb-4">
+                        <div class="success-animation">
+                            <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+                                <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none" />
+                                <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8" />
+                            </svg>
+                        </div>
+                        <h4 class="mt-4">¡Gracias por contactarnos!</h4>
+                        <p class="lead">Tu mensaje ha sido enviado correctamente.</p>
+                        <p id="confirmationDetails" class="mt-3"></p>
+                    </div>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Aceptar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de política de privacidad -->
+    <div class="modal fade" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="privacyModalLabel">Política de Privacidad</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h6>Información que recopilamos</h6>
+                    <p>Recopilamos información personal como nombre, correo electrónico y número telefónico con el único fin de poder contactarte y responder a tus consultas.</p>
+                    
+                    <h6>Uso de la información</h6>
+                    <p>La información proporcionada será utilizada exclusivamente para:</p>
+                    <ul>
+                        <li>Responder a tus consultas</li>
+                        <li>Proveer información sobre nuestros servicios</li>
+                        <li>Mejorar nuestros servicios y comunicaciones</li>
+                    </ul>
+                    
+                    <h6>Protección de datos</h6>
+                    <p>Tus datos están protegidos y no serán compartidos con terceros sin tu consentimiento explícito, excepto cuando sea requerido por ley.</p>
+                    
+                    <h6>Tus derechos</h6>
+                    <p>Tienes derecho a acceder, rectificar y eliminar tus datos personales. Para ejercer estos derechos, contáctanos a través de info@gymfit.com.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary" id="acceptPrivacy" data-bs-dismiss="modal">Acepto</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="text-center">© 2023 GymFit. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- jQuery primero, luego Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Scripts personalizados -->
+    <script src="../assets/js/contact-form.js"></script>
+    <script src="../assets/js/privacy-policy.js"></script>
+</body>
+</html>

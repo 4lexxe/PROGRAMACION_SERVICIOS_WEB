@@ -1,0 +1,190 @@
+/* Modal de confirmación mejorado */
+.modal-checkbox {
+    display: none;
+}
+
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.9);
+    z-index: 1001;
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.3s ease, opacity 0.3s ease, visibility 0s linear 0.3s;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0s linear 0.3s;
+    backdrop-filter: blur(3px);
+}
+
+/* Activación del modal con :checked */
+.modal-checkbox:checked ~ .modal {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, -50%) scale(1);
+    transition: transform 0.3s ease, opacity 0.3s ease, visibility 0s linear;
+}
+
+.modal-checkbox:checked ~ .modal-overlay {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease, visibility 0s linear;
+}
+
+.modal-content {
+    background: var(--card-bg);
+    padding: 3rem 2rem;
+    border-radius: 15px;
+    position: relative;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.modal-close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.05);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+}
+
+.modal-close-btn:hover {
+    background: rgba(0,0,0,0.1);
+}
+
+.modal-close-btn label {
+    cursor: pointer;
+    font-size: 1.8rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.modal-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.modal-content p {
+    color: var(--text-color);
+    margin-bottom: 1.5rem;
+}
+
+/* Ícono de éxito mejorado con animación */
+.success-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    position: relative;
+    box-sizing: content-box;
+}
+
+.success-icon::before {
+    content: '';
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-color: var(--success-color);
+    border-radius: 50%;
+    animation: scaleIn 0.3s ease-in-out;
+}
+
+.success-icon::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 28%;
+    width: 20px;
+    height: 40px;
+    border: solid white;
+    border-width: 0 4px 4px 0;
+    transform: translateY(-65%) rotate(45deg);
+    animation: checkmark 0.3s ease-in-out 0.3s forwards;
+    opacity: 0;
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+@keyframes checkmark {
+    from {
+        opacity: 0;
+        transform: translateY(-65%) rotate(45deg) scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-65%) rotate(45deg) scale(1);
+    }
+}
+
+/* Animación para botón de enviar con spinner */
+.submit-btn.loading {
+    background-color: var(--primary-color);
+}
+
+.spinner {
+    display: none;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .modal-content {
+        padding: 2rem 1.5rem;
+    }
+    
+    .success-icon {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .success-icon::before {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .success-icon::after {
+        width: 15px;
+        height: 30px;
+    }
+}

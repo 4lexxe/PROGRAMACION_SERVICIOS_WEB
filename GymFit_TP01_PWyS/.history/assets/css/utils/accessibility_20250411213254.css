@@ -1,0 +1,84 @@
+/* Mejoras de accesibilidad */
+
+/* Enfoque visible mejorado */
+:focus {
+    outline: 3px solid var(--focus-ring-color);
+    outline-offset: 2px;
+}
+
+/* Estilo para skip links */
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    background: var(--primary-color);
+    color: white;
+    padding: 10px 15px;
+    z-index: 1001;
+    transition: top 0.3s;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Elementos sólo para lectores de pantalla */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Quita animaciones para usuarios que prefieren reducir movimiento */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Mejora la legibilidad del texto para personas con dislexia */
+body.enhanced-readability {
+    font-family: 'OpenDyslexic', var(--font-primary);
+    line-height: 1.7;
+    letter-spacing: 0.5px;
+    word-spacing: 2px;
+}
+
+/* Mejora el contraste de texto en modo alto contraste */
+@media (forced-colors: active) {
+    .btn, 
+    .cta-button, 
+    .feature-item,
+    .card {
+        border: 2px solid;
+    }
+    
+    .icon {
+        forced-color-adjust: none;
+    }
+}
+
+/* Aumentar el tamaño del texto para móviles y tablets */
+@media (max-width: 768px) {
+    body {
+        font-size: 1.1rem;
+    }
+    
+    input, 
+    button, 
+    select, 
+    textarea {
+        font-size: 16px; /* Evita zoom en iOS */
+    }
+}

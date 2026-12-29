@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymFit - Tu gimnasio de confianza</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- CSS personalizado después de Bootstrap -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    
+    <!-- Preload para recursos esenciales -->
+    <link rel="preload" href="assets/video/gym-background.mp4" as="video" type="video/mp4">
+</head>
+<body>
+    <!-- Link de navegación accesible -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <header>
+        <!-- Navbar con megamenú usando Bootstrap -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="/">GymFit</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+                        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item dropdown position-static">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Clases
+                            </a>
+                            <div class="dropdown-menu megamenu w-100">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-3">
+                                            <h6 class="dropdown-header">Clases Grupales</h6>
+                                            <a class="dropdown-item" href="pages/clases.html#yoga">Yoga</a>
+                                            <a class="dropdown-item" href="pages/clases.html#pilates">Pilates</a>
+                                            <a class="dropdown-item" href="pages/clases.html#spinning">Spinning</a>
+                                            <a class="dropdown-item" href="pages/clases.html#zumba">Zumba</a>
+                                            <a class="dropdown-item" href="pages/clases.html#boxeo">Boxeo</a>
+                                        </div>
+                                        <div class="col-md-3">
+                                            <h6 class="dropdown-header">Entrenamiento Funcional</h6>
+                                            <a class="dropdown-item" href="pages/clases.html#crossfit">CrossFit</a>
+                                            <a class="dropdown-item" href="pages/clases.html#hiit">HIIT</a>
+                                            <a class="dropdown-item" href="pages/clases.html#tabata">Tabata</a>
+                                            <a class="dropdown-item" href="pages/clases.html#funcional">Entrenamiento Funcional</a>
+                                            <a class="dropdown-item" href="pages/clases.html#circuit">Circuit Training</a>
+                                        </div>
+                                        <div class="col-md-3">
+                                            <h6 class="dropdown-header">Musculación</h6>
+                                            <a class="dropdown-item" href="pages/clases.html#fuerza">Entrenamiento de Fuerza</a>
+                                            <a class="dropdown-item" href="pages/clases.html#hipertrofia">Hipertrofia</a>
+                                            <a class="dropdown-item" href="pages/clases.html#powerlifting">Powerlifting</a>
+                                            <a class="dropdown-item" href="pages/clases.html#calistenia">Calistenia</a>
+                                            <a class="dropdown-item" href="pages/clases.html#rehabilitacion">Rehabilitación</a>
+                                        </div>
+                                        <div class="col-md-3">
+                                            <div class="p-3 rounded bg-light">
+                                                <h5>Promoción del mes</h5>
+                                                <p>¡50% de descuento en tu primera clase!</p>
+                                                <a href="pages/precios.html" class="btn btn-primary btn-sm">Ver más</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown position-static">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Servicios
+                            </a>
+                            <div class="dropdown-menu megamenu w-100">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-3">
+                                            <h6 class="dropdown-header">Entrenamiento Personal</h6>
+                                            <a class="dropdown-item" href="pages/entrenadores.html">Nuestros Entrenadores</a>
+                                            <a class="dropdown-item" href="pages/servicios.html#personal">Sesiones Personalizadas</a>
+                                            <a class="dropdown-item" href="pages/servicios.html#pareja">Entrenamiento en Pareja</a>
+                                        </div>
+                                        <div class="col-md-3">
+                                            <h6 class="dropdown-header">Evaluación Fitness</h6>
+                                            <a class="dropdown-item" href="pages/servicios.html#inicial">Evaluación Inicial</a>
+                                            <a class="dropdown-item" href="pages/servicios.html#composicion">Composición Corporal</a>
+                                        </div>
+                                        <div class="col-md-3">
+                                            <h6 class="dropdown-header">Nutrición</h6>
+                                            <a class="dropdown-item" href="pages/servicios.html#nutricion">Consulta Nutricional</a>
+                                            <a class="dropdown-item" href="pages/servicios.html#plan">Plan Alimentario</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/instalaciones.html">Instalaciones</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/precios.html">Precios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/blog.html">Blog</a>
+                        </li>
+                    </ul>
+                    <a href="pages/contacto.html" class="btn btn-primary">Contacto</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section con Video de Fondo -->
+        <section class="hero-video-container vh-100 position-relative overflow-hidden">
+            <!-- Video de fondo -->
+            <video class="hero-bg-video position-absolute w-100 h-100 object-fit-cover" autoplay muted loop playsinline>
+                <source src="assets/video/hero.mp4" type="video/mp4">
+                Tu navegador no soporta videos HTML5.
+            </video>
+            
+            <!-- Overlay oscuro animado -->
+            <div class="video-overlay position-absolute w-100 h-100" id="video-overlay"></div>
+            
+            <!-- Contenido del Hero -->
+            <div class="container h-100 position-relative z-3">
+                <div class="row h-100 align-items-center">
+                    <div class="col-lg-8 text-white">
+                        <!-- Título animado con fadeIn -->
+                        <h1 class="display-3 fw-bold hero-title mb-4 invisible">Transforma tu vida</h1>
+                        
+                        <!-- Subtítulo animado con fadeIn delay -->
+                        <p class="lead fs-4 mb-5 invisible hero-subtitle">Comienza tu viaje fitness hoy con los mejores profesionales</p>
+                        
+                        <!-- Botones con slideDown -->
+                        <div class="hero-buttons invisible">
+                            <a href="pages/precios.html" class="btn btn-primary btn-lg me-3">Empezar ahora</a>
+                            <a href="#featured-classes" class="btn btn-outline-light btn-lg">Explorar clases</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scroll indicator -->
+            <div class="scroll-indicator position-absolute bottom-0 start-50 translate-middle-x mb-4 text-white invisible">
+                <div class="mouse-icon mb-2"></div>
+                <span>Desliza para descubrir</span>
+            </div>
+        </section>
+
+        <section class="features snap-section">
+            <div class="container">
+                <h2 class="text-center mb-5">¿Por qué elegirnos?</h2>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body text-center">
+                                <div class="feature-icon display-4 mb-3">🏋️‍♂️</div>
+                                <h3 class="card-title h4">Equipamiento moderno</h3>
+                                <p class="card-text">Las últimas máquinas y equipos para optimizar tu entrenamiento.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body text-center">
+                                <div class="feature-icon display-4 mb-3">👨‍🏫</div>
+                                <h3 class="card-title h4">Entrenadores expertos</h3>
+                                <p class="card-text">Profesionales certificados para guiar tu progreso.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body text-center">
+                                <div class="feature-icon display-4 mb-3">🕰️</div>
+                                <h3 class="card-title h4">Horario flexible</h3>
+                                <p class="card-text">Abierto todos los días con amplios horarios.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-classes py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-5">Clases Destacadas</h2>
+                <div class="row">
+                    <!-- Clase 1: Yoga -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 featured-card">
+                            <img src="assets/images/yoga.png" class="card-img-top" alt="Clase de yoga">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h4">Yoga</h3>
+                                <p class="card-text flex-grow-1">Encuentra tu equilibrio interior y mejora tu flexibilidad con nuestras clases de yoga para todos los niveles.</p>
+                                <div class="card-overlay">
+                                    <div class="overlay-content">
+                                        <h3 class="text-white mb-3">Yoga</h3>
+                                        <p class="text-white mb-4">Descubre la paz interior y desarrolla flexibilidad con instructores certificados.</p>
+                                        <a href="pages/clases.html#yoga" class="btn btn-light">Ver detalles</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Clase 2: CrossFit -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 featured-card">
+                            <img src="assets/images/crossfit.png" class="card-img-top" alt="CrossFit Class">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h4">CrossFit</h3>
+                                <p class="card-text flex-grow-1">Entrena a alta intensidad con ejercicios funcionales que mejorarán tu fuerza y resistencia.</p>
+                                <div class="card-overlay">
+                                    <div class="overlay-content">
+                                        <h3 class="text-white mb-3">CrossFit</h3>
+                                        <p class="text-white mb-4">Entrena a máxima intensidad con nuestros WODs diarios diseñados para desafiarte.</p>
+                                        <a href="pages/clases.html#crossfit" class="btn btn-light">Ver detalles</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Clase 3: Spinning -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 featured-card">
+                            <img src="assets/images/spinning.png" class="card-img-top" alt="Spinning Class">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h4">Spinning</h3>
+                                <p class="card-text flex-grow-1">Quema calorías con nuestras energéticas clases de spinning con música motivadora.</p>
+                                <div class="card-overlay">
+                                    <div class="overlay-content">
+                                        <h3 class="text-white mb-3">Spinning</h3>
+                                        <p class="text-white mb-4">Pedalea al ritmo de la música y quema hasta 600 calorías en cada sesión.</p>
+                                        <a href="pages/clases.html#spinning" class="btn btn-light">Ver detalles</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="counter py-5 bg-dark text-white" id="counters-section">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="counter-box">
+                            <h2 class="counter-number" data-count="500">0</h2>
+                            <span class="counter-plus">+</span>
+                            <p class="counter-text">Socios satisfechos</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="counter-box">
+                            <h2 class="counter-number" data-count="30">0</h2>
+                            <span class="counter-plus">+</span>
+                            <p class="counter-text">Clases semanales</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="counter-box">
+                            <h2 class="counter-number" data-count="15">0</h2>
+                            <p class="counter-text">Entrenadores expertos</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 mb-4">
+                        <div class="counter-box">
+                            <h2 class="counter-number" data-count="10">0</h2>
+                            <p class="counter-text">Años de experiencia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Lo que dicen nuestros clientes</h2>
+                
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <!-- Testimonio 1 -->
+                        <div class="carousel-item active">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar" data-initials="MG"></div>
+                                <div class="testimonial-content">
+                                    <div class="testimonial-text">
+                                        "Increíble ambiente y resultados. En solo tres meses logré mi meta de tonificación."
+                                    </div>
+                                    <div class="testimonial-name">María González</div>
+                                    <div class="testimonial-rating">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonio 2 -->
+                        <div class="carousel-item">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar" data-initials="RS"></div>
+                                <div class="testimonial-content">
+                                    <div class="testimonial-text">
+                                        "Los mejores entrenadores. Siempre atentos y dando consejos personalizados."
+                                    </div>
+                                    <div class="testimonial-name">Roberto Sánchez</div>
+                                    <div class="testimonial-rating">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonio 3 -->
+                        <div class="carousel-item">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar" data-initials="LR"></div>
+                                <div class="testimonial-content">
+                                    <div class="testimonial-text">
+                                        "Instalaciones de primera y equipamiento moderno. Lo recomiendo totalmente."
+                                    </div>
+                                    <div class="testimonial-name">Lucía Rodríguez</div>
+                                    <div class="testimonial-rating">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonio 4 -->
+                        <div class="carousel-item">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar" data-initials="JP"></div>
+                                <div class="testimonial-content">
+                                    <div class="testimonial-text">
+                                        "El programa de nutrición complementario a mi entrenamiento cambió mi vida por completo."
+                                    </div>
+                                    <div class="testimonial-name">Javier Pérez</div>
+                                    <div class="testimonial-rating">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                        <img src="assets/images/star-filled.svg" alt="★" width="16" height="16">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Controles de navegación -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                    
+                    <!-- Indicadores -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonio 1"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Testimonio 2"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Testimonio 3"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="3" aria-label="Testimonio 4"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section py-5 bg-primary text-white">
+            <div class="container text-center">
+                <h2 class="mb-3">¿Listo para transformar tu vida?</h2>
+                <p class="lead mb-4">Únete ahora y obtén un 20% de descuento en tu primera mensualidad</p>
+                <a href="pages/contacto.html" class="btn btn-light btn-lg">Contáctanos</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <h3 class="h5 mb-3">GymFit</h3>
+                    <p>Tu gimnasio de confianza para alcanzar tus metas fitness con los mejores profesionales.</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h3 class="h5 mb-3">Enlaces rápidos</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="pages/clases.html" class="text-white text-decoration-none">Clases</a></li>
+                        <li class="mb-2"><a href="pages/entrenadores.html" class="text-white text-decoration-none">Entrenadores</a></li>
+                        <li class="mb-2"><a href="pages/precios.html" class="text-white text-decoration-none">Precios</a></li>
+                        <li class="mb-2"><a href="pages/contacto.html" class="text-white text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h3 class="h5 mb-3">Newsletter</h3>
+                    <form>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Tu email">
+                            <button class="btn btn-primary" type="submit">Suscribirse</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h3 class="h5 mb-3">Ubicación</h3>
+                    <p>Facultad de Ingeniería - UNJu<br>Av. Italia esquina Martiarena<br>San Salvador de Jujuy, Argentina</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-2"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-2"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white me-2"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top border-secondary pt-4 mt-4 text-center">
+                <p class="small">&copy; 2023 GymFit. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Toggle de modo oscuro con estructura mejorada y mejor posición -->
+    <div class="theme-toggle-container position-fixed bottom-0 end-0 m-3">
+        <div class="form-check form-switch">
+            <input class="form-check-input" type="checkbox" id="darkModeToggle">
+            <label class="form-check-label" for="darkModeToggle" aria-label="Cambiar tema claro/oscuro">
+                <i class="bi bi-moon"></i>
+            </label>
+        </div>
+    </div>
+    
+    <!-- jQuery primero, luego Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Scripts personalizados -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/darkmode.js"></script>
+    <script src="assets/js/testimonials.js"></script>
+
+    <!-- Script personalizado para las animaciones del hero -->
+    <script>
+        $(document).ready(function() {
+            // Animación del overlay
+            $("#video-overlay").animate({
+                opacity: 0.7
+            }, 1000);
+            
+            // Secuencia de animaciones para los elementos del hero
+            setTimeout(function() {
+                // Fadeín del título
+                $(".hero-title").removeClass('invisible').hide().fadeIn(1000);
+                
+                // Fadeín del subtítulo con delay
+                setTimeout(function() {
+                    $(".hero-subtitle").removeClass('invisible').hide().fadeIn(1000);
+                    
+                    // Slidedown de los botones
+                    setTimeout(function() {
+                        $(".hero-buttons").removeClass('invisible').hide().slideDown(800);
+                        
+                        // Finalmente mostrar el indicador de scroll
+                        setTimeout(function() {
+                            $(".scroll-indicator").removeClass('invisible').hide().fadeIn(500);
+                        }, 500);
+                    }, 500);
+                }, 500);
+            }, 500);
+            
+            // Efecto parallax en el video al hacer scroll
+            $(window).scroll(function() {
+                let scrollPosition = $(window).scrollTop();
+                $('.hero-bg-video').css('transform', 'translateY(' + (scrollPosition * 0.3) + 'px)');
+            });
+
+            // Contador animado
+            $('.counter-number').each(function() {
+                let $this = $(this);
+                let countTo = $this.attr('data-count');
+                let currentCount = 0;
+                let increment = Math.ceil(countTo / 100);
+                
+                let interval = setInterval(function() {
+                    currentCount += increment;
+                    if (currentCount >= countTo) {
+                        currentCount = countTo;
+                        clearInterval(interval);
+                    }
+                    $this.text(currentCount);
+                }, 50);
+            });
+        });
+    </script>
+</body>
+</html>

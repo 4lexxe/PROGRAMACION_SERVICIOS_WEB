@@ -1,0 +1,130 @@
+:root {
+    /* Colores principales */
+    --primary-color: #4CAF50;
+    --secondary-color: #2196F3;
+    --accent-color: #FF4081;
+    
+    /* Escala de grises */
+    --gray-100: #f8f9fa;
+    --gray-200: #e9ecef;
+    --gray-300: #dee2e6;
+    --gray-400: #ced4da;
+    --gray-500: #adb5bd;
+    --gray-600: #6c757d;
+    --gray-700: #495057;
+    --gray-800: #343a40;
+    --gray-900: #212529;
+
+    /* Colores de estado - mejorados para accesibilidad */
+    --success-color: #2e7d32; /* AA compliant */
+    --warning-color: #f57c00; /* AA compliant */
+    --error-color: #d32f2f;   /* AAA compliant */
+
+    /* Variables para modo oscuro/claro */
+    --bg-color: #ffffff;
+    --bg-alt-color: #f8f9fa;
+    --text-color: var(--gray-900);
+    --text-muted: var(--gray-600);
+    --card-bg: #ffffff;
+    --card-border: var(--gray-300);
+    --border-color: var(--gray-300);
+    --focus-ring-color: rgba(33, 150, 243, 0.5);
+    
+    /* Shadow y efectos */
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 8px rgba(0,0,0,0.1);
+    --shadow-lg: 0 10px 25px rgba(0,0,0,0.15);
+    
+    /* Transiciones */
+    --transition-fast: 0.15s ease;
+    --transition-normal: 0.25s ease;
+    --transition-slow: 0.4s ease-in-out;
+}
+
+/* Modo oscuro - versión con !important para forzar aplicación */
+body.dark-mode {
+    /* Invertimos el bg-color a blanco en modo oscuro como solicitado */
+    --bg-color: #FFFFFF !important;
+    /* El resto permanece oscuro para contrastar */
+    --bg-alt-color: #1e1e1e !important;
+    --text-color: #000000 !important; /* Cambiamos a negro para contrastar con fondo blanco */
+    --text-muted: #333333 !important;
+    --card-bg: #f0f0f0 !important; /* Gris claro para tarjetas */
+    --card-border: #cccccc !important;
+    --border-color: #dddddd !important;
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.1) !important;
+    --shadow-md: 0 4px 8px rgba(0,0,0,0.15) !important;
+    --shadow-lg: 0 8px 24px rgba(0,0,0,0.2) !important;
+}
+
+/* Asegurar que el modo oscuro sobrescriba elementos específicos */
+body.dark-mode {
+    background-color: #FFFFFF !important; /* Forzar fondo blanco */
+    color: #000000 !important; /* Texto negro para contraste */
+}
+
+body.dark-mode .header {
+    background-color: #FFFFFF !important;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1) !important;
+}
+
+body.dark-mode .logo {
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .menu a {
+    color: #000000 !important; /* Texto negro para menú */
+}
+
+body.dark-mode .menu a:hover {
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .footer {
+    background-color: #f0f0f0 !important; /* Footer claro */
+    color: #000000 !important;
+}
+
+body.dark-mode .card,
+body.dark-mode .pricing-card,
+body.dark-mode .blog-post,
+body.dark-mode .feature-item,
+body.dark-mode .testimonial-card {
+    background-color: #f0f0f0 !important;
+    border-color: #dddddd !important;
+}
+
+body.dark-mode .mega-menu {
+    background-color: #FFFFFF !important;
+}
+
+/* Otras secciones que normalmente serían oscuras */
+body.dark-mode .counter,
+body.dark-mode .cta-section {
+    background-color: #f0f0f0 !important;
+    color: #000000 !important;
+}
+
+/* Asegurar que los elementos con background usando variables también sean claros */
+body.dark-mode [style*="--bg-color"] {
+    background-color: #FFFFFF !important;
+}
+
+/* Modo oscuro basado en preferencia del sistema */
+@media (prefers-color-scheme: dark) {
+    :root {
+        /* Variables para modo oscuro */
+        --bg-color: #FFFFFF;
+        --bg-alt-color: #1e1e1e;
+        --text-color: #000000;
+        --text-muted: #333333;
+        --card-bg: #f0f0f0;
+        --card-border: #cccccc;
+        --border-color: #dddddd;
+        
+        /* Ajuste de sombras para modo oscuro */
+        --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+        --shadow-md: 0 4px 8px rgba(0,0,0,0.15);
+        --shadow-lg: 0 8px 24px rgba(0,0,0,0.2);
+    }
+}

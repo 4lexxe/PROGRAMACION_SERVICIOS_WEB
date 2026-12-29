@@ -1,0 +1,54 @@
+/* Barras de habilidades animadas */
+.skill-bars {
+    padding: 0.5rem 0;
+}
+
+.skill {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.skill span:first-child {
+    flex: 1;
+    text-align: left;
+    font-weight: 500;
+}
+
+/* Estilos de la barra de progreso */
+.bar {
+    background: var(--gray-200);
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+    flex: 2;
+    margin: 0 0.5rem;
+}
+
+/* Animación para llenar la barra de progreso */
+.progress {
+    height: 100%;
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    transform: scaleX(0); /* Inicialmente vacía */
+    transform-origin: left;
+    animation: fillBar 1.2s ease-out forwards;
+    border-radius: 4px;
+}
+
+/* Valor numérico de la habilidad */
+.skill .skill-value {
+    margin-left: 0.5rem;
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+/* Animación para llenar la barra */
+@keyframes fillBar {
+    0% {
+        transform: scaleX(0);
+    }
+    100% {
+        transform: scaleX(1);
+    }
+}

@@ -1,0 +1,171 @@
+/* Estilos para la sección de testimonios */
+.testimonials {
+  background-color: #f8f9fa;
+  padding: 5rem 0;
+  position: relative;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2.2rem;
+  color: #333;
+}
+
+/* Tarjeta de testimonio */
+.testimonial-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 0 auto;
+  max-width: 800px;
+  transition: transform 0.4s ease;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Avatar del testimonio */
+.testimonial-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color, #4CAF50), var(--secondary-color, #2196F3));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.testimonial-avatar::before {
+  content: attr(data-initials);
+}
+
+/* Contenido del testimonio */
+.testimonial-content {
+  flex: 1;
+}
+
+.testimonial-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  font-style: italic;
+  color: var(--text-color, #333);
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.testimonial-name {
+  font-weight: 600;
+  color: var(--primary-color, #4CAF50);
+  margin-bottom: 0.5rem;
+}
+
+/* Estrellas de valoración */
+.testimonial-rating {
+  display: flex;
+  gap: 5px;
+}
+
+.testimonial-rating img {
+  width: 16px;
+  height: 16px;
+}
+
+/* Personalización de los indicadores */
+.carousel-indicators {
+  bottom: -50px;
+}
+
+.carousel-indicators button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #d1d5db;
+  opacity: 1;
+  margin: 0 5px;
+}
+
+.carousel-indicators button.active {
+  background-color: var(--primary-color, #4CAF50);
+}
+
+/* Personalización de los controles de navegación */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 40px;
+  height: 40px;
+  background-color: var(--primary-color, #4CAF50);
+  border-radius: 50%;
+  opacity: 0.7;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.carousel-control-prev {
+  left: -5%;
+}
+
+.carousel-control-next {
+  right: -5%;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  opacity: 0.9;
+}
+
+/* Animación para la entrada de testimonios */
+.carousel-item .testimonial-card {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.carousel-item.active .testimonial-card {
+  animation: fadeInUp 0.5s forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .testimonial-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+  
+  .testimonial-text {
+    font-size: 1rem;
+  }
+  
+  .testimonial-rating {
+    justify-content: center;
+  }
+  
+  .carousel-control-prev,
+  .carousel-control-next {
+    display: none;
+  }
+}

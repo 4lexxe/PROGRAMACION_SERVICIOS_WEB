@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precios - GymFit</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+    <header class="header clip-diagonal">
+        <nav class="nav-main">
+            <a href="/" class="logo">GymFit</a>
+            <div class="menu-container">
+                <ul class="menu">
+                    <li class="menu-item">
+                        <a href="clases.html">Clases</a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-column">
+                                    <h3>Clases Grupales</h3>
+                                    <ul>
+                                        <li><a href="clases.html#yoga">Yoga</a></li>
+                                        <li><a href="clases.html#pilates">Pilates</a></li>
+                                        <li><a href="clases.html#spinning">Spinning</a></li>
+                                        <li><a href="clases.html#crossfit">CrossFit</a></li>
+                                        <li><a href="clases.html#musculacion">Musculación</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="entrenadores.html">Entrenadores</a></li>
+                    <li><a href="precios.html">Precios</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contacto.html" class="btn-contact">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="pricing-hero">
+        <h1>Nuestros Planes</h1>
+        <p>Encuentra el plan perfecto para ti</p>
+    </section>
+
+    <main class="pricing-container">
+        <!-- Toggle mejorado para cambiar entre planes mensuales y anuales -->
+        <div class="pricing-toggle">
+            <input type="checkbox" id="pricing-switch" class="pricing-checkbox">
+            <label for="pricing-switch" class="pricing-label">
+                <span>Mensual</span>
+                <span>Anual</span>
+                <div class="toggle-slider"></div>
+            </label>
+            <p class="pricing-note">Ahorra hasta un 20% con nuestros planes anuales</p>
+        </div>
+
+        <div class="pricing-grid">
+            <article class="pricing-card">
+                <div class="card-badge">Básico</div>
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="monthly">30</span>
+                    <span class="annual">300</span>
+                    <span class="period">/mes</span>
+                </div>
+                <div class="savings">Ahorra 20% en plan anual</div>
+                <ul class="features">
+                    <li>
+                        <i class="feature-icon">✓</i>Acceso básico
+                        <span class="tooltip" data-tooltip="Acceso en horario reducido (8am-5pm)">ℹ</span>
+                    </li>
+                    <li>
+                        <i class="feature-icon">✓</i>2 clases/mes
+                        <span class="tooltip" data-tooltip="Elige entre yoga o pilates">ℹ</span>
+                    </li>
+                    <li>
+                        <i class="feature-icon">✓</i>Vestuarios
+                    </li>
+                    <li class="disabled">
+                        <i class="feature-icon">✕</i>Entrenador personal
+                    </li>
+                </ul>
+                <button class="select-plan">Elegir Plan</button>
+            </article>
+
+            <article class="pricing-card featured">
+                <div class="card-badge popular">Más popular</div>
+                <h3>Premium</h3>
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="monthly">50</span>
+                    <span class="annual">480</span>
+                    <span class="period">/mes</span>
+                </div>
+                <div class="savings">Ahorra 20% en plan anual</div>
+                <ul class="features">
+                    <li>
+                        <i class="feature-icon">✓</i>Acceso completo
+                        <span class="tooltip" data-tooltip="Acceso 24/7 a todas las instalaciones">ℹ</span>
+                    </li>
+                    <li>
+                        <i class="feature-icon">✓</i>8 clases/mes
+                        <span class="tooltip" data-tooltip="Acceso a todas las clases grupales">ℹ</span>
+                    </li>
+                    <li>
+                        <i class="feature-icon">✓</i>Vestuarios + Sauna
+                    </li>
+                    <li>
+                        <i class="feature-icon">✓</i>1 sesión con entrenador
+                        <span class="tooltip" data-tooltip="Una sesión mensual personalizada">ℹ</span>
+                    </li>
+                </ul>
+                <button class="select-plan featured">Elegir Plan</button>
+            </article>
+
+            <article class="pricing-card">
+                <div class="card-badge">Elite</div>
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="monthly">80</span>
+                    <span class="annual">768</span>
+                    <span class="period">/mes</span>
+                </div>
+                <div class="savings">Ahorra 20% en plan anual</div>
+                <ul class="features">
+                    <li>
+                        <i class="feature-icon">✓</i>Todo incluido
+                    </li>
+                    <li>
+                        <i class="feature-icon">✓</i>Clases ilimitadas
+                    </li>
+                    <li>
+                        <i class="feature-icon">✓</i>Spa completo
+                    </li>
+                    <li>
+                        <i class="feature-icon">✓</i>4 sesiones con entrenador
+                        <span class="tooltip" data-tooltip="Seguimiento personalizado">ℹ</span>
+                    </li>
+                </ul>
+                <button class="select-plan">Elegir Plan</button>
+            </article>
+        </div>
+
+        <section class="pricing-faq">
+            <h2>Preguntas Frecuentes</h2>
+            <div class="faq-list">
+                <details>
+                    <summary>¿Puedo cancelar mi membresía en cualquier momento?</summary>
+                    <p>Sí, puedes cancelar la membresía mensual en cualquier momento. Las membresías anuales tienen un período mínimo de compromiso de 6 meses.</p>
+                </details>
+                <details>
+                    <summary>¿Hay alguna tarifa de inscripción?</summary>
+                    <p>No cobramos tarifa de inscripción. Solo pagas por tu plan mensual o anual.</p>
+                </details>
+                <details>
+                    <summary>¿Ofrecen planes familiares?</summary>
+                    <p>Sí, tenemos planes familiares con descuentos especiales. Consulta con nuestro equipo para más información.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <!-- Similar al footer del index -->
+    </footer>
+    
+    <!-- Script para funcionamiento del toggle de precios -->
+    <script src="../assets/js/pricing-toggle.js"></script>
+</body>
+</html>
